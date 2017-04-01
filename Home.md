@@ -1,0 +1,1 @@
+We use this wiki as a scratchpad/basic collaborating bounce board as we develop OpenEMR. Official OpenEMR documentation can be found at http://open-emr.org/wiki - this wiki is for quick, short, and non-permanent interactions between developers.
