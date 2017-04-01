@@ -25,7 +25,7 @@ A Medical Administration Record (aka "MAR") provides a record for all medication
 * Basic interaction checker (Alert to allergies)
 
 ## Potential Development Routes
-1. Create OpenEMR\MAR namespace
+1. Create `OpenEMR\MAR` namespace
 2. Investigate routes to administration
 3. Evaluate usage of event-driven functions
 4. Sketch out full data entity
