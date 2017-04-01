@@ -1,5 +1,3 @@
-# Medical Administration Record<br/>Exploratory Roadmap
-
 ## What is a Medical Administration Record
 A Medical Administration Record (aka "MAR") provides a record for all medicationsa patient at a given encounter (think a hospital visit). It is often considered the official documentation for a patient, and nurses use it as the "golden standard" when deciding if a patient is able to receive a medication. Medications include scheduled, as needed (PRN), discontinued, as well as one-off prescriptions.
 
