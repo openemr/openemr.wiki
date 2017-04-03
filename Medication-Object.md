@@ -1,0 +1,1 @@
+What a "medication" object looks like / needs to be inside of OpenEMR
