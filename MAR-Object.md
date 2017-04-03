@@ -1,0 +1,1 @@
+What a `Medication Administration Record` Object looks like / needs to be in OpenEMR
